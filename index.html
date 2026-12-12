@@ -4,24 +4,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080D19">
+<meta name="theme-color" content="#080B16">
 
-<title>TDR | Official Socials</title>
-<meta name="description" content="Connect with TDR across all official social media platforms.">
+<title>TDR | Connect With Me</title>
+<meta name="description" content="Connect with TDR on official social media platforms.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
 <style>
 :root {
-    --bg: #080D19;
-    --surface: #101A2B;
-    --blue: #347EFF;
-    --light-blue: #79ADFF;
-    --text: #F4F7FC;
-    --muted: #8794AA;
-    --border: rgba(255,255,255,.09);
+    --bg: #080b16;
+    --blue: #397eff;
+    --white: #ffffff;
+    --muted: #919db1;
 }
 
 * {
@@ -30,345 +26,321 @@
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
 body {
     min-height: 100vh;
-    overflow-x: hidden;
     font-family: 'Inter', sans-serif;
-    color: var(--text);
+    color: var(--white);
     background: var(--bg);
+    overflow-x: hidden;
 }
-
-/* BACKGROUND */
 
 .background {
     position: fixed;
     inset: 0;
-    z-index: -2;
-    overflow: hidden;
+    z-index: -1;
     background:
-        radial-gradient(ellipse at 50% -10%, #17376b 0%, transparent 48%),
-        linear-gradient(145deg, #080D19, #0A1120 65%, #080D19);
+        radial-gradient(ellipse at 50% 5%, #172d55 0%, transparent 45%),
+        radial-gradient(circle at 5% 80%, #17214a 0%, transparent 30%),
+        radial-gradient(circle at 95% 70%, #24153e 0%, transparent 30%),
+        #080b16;
 }
 
-.glow {
-    position: absolute;
-    width: 400px;
-    height: 400px;
+.orb {
+    position: fixed;
+    width: 250px;
+    height: 250px;
     border-radius: 50%;
-    filter: blur(110px);
-    opacity: .14;
-    background: #236BFF;
+    filter: blur(100px);
+    opacity: .12;
     pointer-events: none;
 }
 
-.glow.one {
-    top: 20%;
-    left: -250px;
+.orb.one {
+    background: #1677ff;
+    top: 15%;
+    left: -120px;
 }
 
-.glow.two {
-    bottom: -250px;
-    right: -200px;
+.orb.two {
+    background: #a32cff;
+    bottom: 5%;
+    right: -120px;
 }
-
-/* LAYOUT */
 
 .page {
-    width: 100%;
     min-height: 100vh;
     display: flex;
-    align-items: center;
     justify-content: center;
-    padding: 55px 20px 30px;
+    align-items: center;
+    padding: 50px 20px;
 }
 
 .container {
     width: 100%;
-    max-width: 480px;
+    max-width: 570px;
     text-align: center;
 }
 
 /* BRAND */
 
 .brand {
+    width: 88px;
+    height: 88px;
+    margin: 0 auto 23px;
+    border-radius: 27px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(145deg, #234c8d, #0a1730 70%);
+    border: 1px solid rgba(111,169,255,.5);
+    box-shadow:
+        0 12px 0 #081329,
+        0 17px 30px rgba(0,0,0,.55),
+        inset 0 2px 5px rgba(255,255,255,.25),
+        0 0 35px rgba(45,120,255,.22);
+    transform: perspective(500px) rotateX(5deg);
+    animation: float 4s ease-in-out infinite;
+}
+
+.brand span {
+    font-size: 36px;
+    font-weight: 900;
+    letter-spacing: -3px;
+    text-shadow: 0 3px 0 rgba(0,0,0,.35);
+}
+
+.brand span b {
+    color: #77b4ff;
+}
+
+h1 {
+    font-size: clamp(39px, 8vw, 58px);
+    font-weight: 900;
+    letter-spacing: -3px;
+}
+
+h1 span {
+    background: linear-gradient(100deg, #6baaff, #ffffff, #648dff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.subtitle {
+    margin: 13px auto 0;
+    max-width: 350px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.tag {
     display: inline-flex;
     align-items: center;
-    gap: 13px;
-    margin-bottom: 28px;
-    animation: fadeDown .8s ease both;
-}
-
-.brand-symbol {
-    width: 58px;
-    height: 58px;
-    border-radius: 18px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: linear-gradient(145deg, #17386E, #0E1A30);
-    border: 1px solid rgba(92,151,255,.35);
-    box-shadow: 0 8px 35px rgba(30,100,255,.18);
-    font-size: 25px;
-    font-weight: 900;
-    letter-spacing: -2px;
-}
-
-.brand-symbol span {
-    color: var(--light-blue);
-}
-
-.brand-name {
-    font-size: 20px;
+    gap: 8px;
+    padding: 9px 15px;
+    margin-bottom: 20px;
+    border-radius: 30px;
+    background: rgba(56,124,255,.10);
+    border: 1px solid rgba(96,153,255,.24);
+    color: #a9cbff;
+    font-size: 10px;
     font-weight: 800;
     letter-spacing: 2px;
 }
 
-.brand-name small {
-    display: block;
-    color: var(--muted);
-    font-size: 9px;
-    letter-spacing: 3px;
-    margin-top: 4px;
-    font-weight: 600;
-}
-
-/* HERO */
-
-.hero {
-    animation: fadeUp .8s .1s ease both;
-}
-
-.eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 8px 13px;
-    border: 1px solid rgba(87,147,255,.2);
-    border-radius: 30px;
-    color: #A6C6FF;
-    background: rgba(49,110,225,.09);
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 1.8px;
-    text-transform: uppercase;
-}
-
-.status-dot {
+.tag i {
     width: 7px;
     height: 7px;
     border-radius: 50%;
-    background: #57B98B;
-    box-shadow: 0 0 10px #57B98B;
+    background: #50d69b;
+    box-shadow: 0 0 10px #50d69b;
 }
 
-.hero h1 {
-    font-size: clamp(48px, 11vw, 76px);
-    font-weight: 900;
-    letter-spacing: -5px;
-    line-height: 1.12;
-    margin-top: 20px;
+/* SOCIAL GRID */
+
+.social-area {
+    margin-top: 45px;
 }
 
-.hero h1 span {
-    color: transparent;
-    background: linear-gradient(110deg, #FFFFFF 15%, #80B3FF 85%);
-    background-clip: text;
-    -webkit-background-clip: text;
-}
-
-.hero p {
-    color: var(--muted);
-    font-size: 14px;
-    line-height: 1.9;
-    max-width: 340px;
-    margin: 15px auto 0;
-}
-
-/* SOCIAL SECTION */
-
-.social-section {
-    margin-top: 42px;
-    text-align: left;
-    animation: fadeUp .8s .25s ease both;
-}
-
-.section-heading {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 15px;
-    padding: 0 3px;
-}
-
-.section-heading h2 {
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 1.7px;
-    color: #DCE7F8;
-    text-transform: uppercase;
-}
-
-.section-heading span {
+.section-title {
     font-size: 11px;
-    color: var(--muted);
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #9eacc3;
+    margin-bottom: 25px;
 }
 
-.social-list {
+.social-grid {
     display: grid;
-    gap: 12px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
 }
 
-/* SOCIAL CARD */
+/* 3D CARDS */
 
 .social-card {
+    --main: #3287ff;
+    --deep: #1249a3;
+    --light: #91c4ff;
+
+    min-height: 185px;
     position: relative;
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    padding: 15px 17px;
-    min-height: 79px;
-    border-radius: 17px;
-    border: 1px solid var(--border);
-    background: linear-gradient(110deg,
-        rgba(255,255,255,.055),
-        rgba(255,255,255,.018));
+    overflow: hidden;
     text-decoration: none;
     color: white;
-    overflow: hidden;
+    border-radius: 23px;
+    padding: 25px 15px 20px;
+
+    background:
+        linear-gradient(145deg,
+            rgba(255,255,255,.12),
+            rgba(255,255,255,.025) 55%),
+        #111a2b;
+
+    border: 1px solid rgba(255,255,255,.11);
+
+    box-shadow:
+        0 9px 0 #080e1a,
+        0 15px 30px rgba(0,0,0,.35),
+        inset 0 1px 1px rgba(255,255,255,.16);
+
     transition:
-        transform .3s ease,
-        border-color .3s ease,
-        background .3s ease,
-        box-shadow .3s ease;
+        transform .35s ease,
+        box-shadow .35s ease,
+        border-color .35s ease;
+
+    animation: appear .8s both;
 }
 
-.social-card::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: -100%;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(90deg,
-        transparent,
-        rgba(255,255,255,.055),
-        transparent);
-    transition: left .6s ease;
-}
-
-.social-card:hover::before {
-    left: 100%;
-}
+.social-card:nth-child(2) { animation-delay: .12s; }
+.social-card:nth-child(3) { animation-delay: .24s; }
+.social-card:nth-child(4) { animation-delay: .36s; }
 
 .social-card:hover {
-    transform: translateY(-4px);
-    border-color: rgba(91,151,255,.48);
-    background: linear-gradient(110deg,
-        rgba(38,91,173,.20),
-        rgba(255,255,255,.035));
-    box-shadow: 0 12px 30px rgba(0,0,0,.22);
+    transform: translateY(-9px) scale(1.025);
+    border-color: var(--main);
+    box-shadow:
+        0 13px 0 var(--deep),
+        0 24px 45px rgba(0,0,0,.4),
+        0 0 35px color-mix(in srgb, var(--main) 25%, transparent);
 }
 
-.social-icon {
-    width: 46px;
-    height: 46px;
-    flex-shrink: 0;
-    border-radius: 14px;
+.social-card:active {
+    transform: translateY(-2px);
+}
+
+/* COLORED 3D ICON */
+
+.icon-box {
+    width: 77px;
+    height: 77px;
+    margin: 0 auto 19px;
+    border-radius: 23px;
     display: grid;
     place-items: center;
-    background: rgba(66,130,245,.12);
-    border: 1px solid rgba(94,150,255,.14);
-    color: #8DB8FF;
+    position: relative;
+
+    background: linear-gradient(145deg, var(--light), var(--main) 45%, var(--deep));
+    border: 1px solid rgba(255,255,255,.38);
+
+    box-shadow:
+        0 7px 0 var(--deep),
+        0 13px 22px rgba(0,0,0,.4),
+        inset 0 2px 5px rgba(255,255,255,.48),
+        inset 0 -5px 9px rgba(0,0,0,.2);
+
+    transition: transform .35s ease;
 }
 
-.social-icon svg {
-    width: 23px;
-    height: 23px;
-    fill: currentColor;
+.social-card:hover .icon-box {
+    transform: perspective(300px) rotateY(-10deg) rotateX(8deg) scale(1.08);
 }
 
-.social-info {
-    flex: 1;
-    min-width: 0;
+.icon-box svg {
+    width: 38px;
+    height: 38px;
+    fill: white;
+    filter: drop-shadow(0 3px 2px rgba(0,0,0,.28));
 }
 
-.social-info h3 {
-    font-size: 14px;
-    font-weight: 700;
-    margin-bottom: 5px;
+.social-card h2 {
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: .3px;
 }
 
-.social-info p {
-    font-size: 11px;
-    color: var(--muted);
+.visit {
+    display: inline-block;
+    margin-top: 9px;
+    color: #a9b7cc;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: color .3s;
 }
 
-.arrow {
-    width: 31px;
-    height: 31px;
-    display: grid;
-    place-items: center;
-    border-radius: 10px;
-    background: rgba(255,255,255,.045);
-    color: #8BA6CD;
-    font-size: 17px;
-    transition: .3s ease;
-}
-
-.social-card:hover .arrow {
-    background: var(--blue);
+.social-card:hover .visit {
     color: white;
-    transform: translate(2px,-2px);
+}
+
+/* INDIVIDUAL BRAND COLORS */
+
+.telegram {
+    --main: #2AABEE;
+    --deep: #1269A3;
+    --light: #9AE0FF;
+}
+
+.tiktok {
+    --main: #20252E;
+    --deep: #090B10;
+    --light: #737E8E;
+}
+
+.instagram {
+    --main: #E94B9A;
+    --deep: #8434A8;
+    --light: #FFC16E;
+}
+
+.youtube {
+    --main: #FF3434;
+    --deep: #A90019;
+    --light: #FF9999;
 }
 
 /* FOOTER */
 
 .footer {
-    margin-top: 35px;
+    margin-top: 43px;
     padding-top: 22px;
-    border-top: 1px solid rgba(255,255,255,.07);
-    animation: fadeUp 1s .4s ease both;
+    border-top: 1px solid rgba(255,255,255,.08);
 }
 
-.footer-brand {
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 3px;
-    color: #AFCBFA;
+.footer strong {
+    letter-spacing: 4px;
+    font-size: 12px;
+    color: #8eb9ff;
 }
 
 .footer p {
-    margin-top: 9px;
-    color: #59677D;
+    color: #65738a;
     font-size: 10px;
+    margin-top: 11px;
     letter-spacing: .5px;
-}
-
-.footer p span {
-    color: #79AFFF;
 }
 
 /* ANIMATIONS */
 
-@keyframes fadeUp {
-    from {
-        opacity: 0;
-        transform: translateY(22px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+@keyframes float {
+    0%, 100% { transform: translateY(0) perspective(500px) rotateX(5deg); }
+    50% { transform: translateY(-7px) perspective(500px) rotateX(5deg); }
 }
 
-@keyframes fadeDown {
+@keyframes appear {
     from {
         opacity: 0;
-        transform: translateY(-15px);
+        transform: translateY(25px);
     }
     to {
         opacity: 1;
@@ -378,59 +350,52 @@ body {
 
 /* RESPONSIVE */
 
-@media (max-width: 600px) {
+@media(max-width: 480px) {
     .page {
-        padding: 38px 20px 25px;
+        padding: 40px 17px;
     }
 
-    .container {
-        max-width: 420px;
-    }
-
-    .brand {
-        margin-bottom: 25px;
-    }
-
-    .hero h1 {
-        letter-spacing: -3px;
-    }
-
-    .hero p {
-        font-size: 13px;
-        padding: 0 10px;
-    }
-
-    .social-section {
-        margin-top: 34px;
+    .social-grid {
+        gap: 15px;
     }
 
     .social-card {
-        min-height: 75px;
-        padding: 13px 14px;
-        border-radius: 15px;
+        min-height: 166px;
+        padding: 21px 10px 17px;
+        border-radius: 19px;
     }
 
-    .social-icon {
-        width: 43px;
-        height: 43px;
+    .icon-box {
+        width: 68px;
+        height: 68px;
+        border-radius: 20px;
+        margin-bottom: 17px;
+    }
+
+    .icon-box svg {
+        width: 34px;
+        height: 34px;
+    }
+
+    h1 {
+        letter-spacing: -2px;
     }
 }
 
-@media (max-width: 350px) {
-    .hero h1 {
-        font-size: 44px;
+@media(max-width: 340px) {
+    .social-grid {
+        gap: 10px;
     }
 
     .social-card {
-        gap: 11px;
+        min-height: 150px;
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media(prefers-reduced-motion: reduce) {
     *, *::before, *::after {
-        animation-duration: .01ms !important;
-        transition-duration: .01ms !important;
-        scroll-behavior: auto !important;
+        animation: none !important;
+        transition: none !important;
     }
 }
 </style>
@@ -438,139 +403,109 @@ body {
 
 <body>
 
-<div class="background">
-    <div class="glow one"></div>
-    <div class="glow two"></div>
-</div>
+<div class="background"></div>
+<div class="orb one"></div>
+<div class="orb two"></div>
 
 <main class="page">
 <div class="container">
 
-    <!-- BRAND -->
     <div class="brand">
-        <div class="brand-symbol">TD<span>R</span></div>
-        <div class="brand-name">
-            TDR
-            <small>OFFICIAL SOCIALS</small>
-        </div>
+        <span>TDR<b>.</b></span>
     </div>
 
-    <!-- HERO -->
-    <header class="hero">
-
-        <div class="eyebrow">
-            <span class="status-dot"></span>
-            CONNECT WITH ME
+    <header>
+        <div class="tag">
+            <i></i>
+            OFFICIAL SOCIAL PLATFORMS
         </div>
 
-        <h1>Find me <span>online.</span></h1>
+        <h1>Connect <span>With Me</span></h1>
 
-        <p>
-            One place. All platforms.
-            Follow my journey and stay connected
-            across my official social media channels.
+        <p class="subtitle">
+            Follow my journey, explore my content,
+            and stay connected across all my platforms.
         </p>
-
     </header>
 
-    <!-- SOCIAL LINKS -->
-    <section class="social-section">
+    <section class="social-area">
 
-        <div class="section-heading">
-            <h2>My Social Platforms</h2>
-            <span>04 Platforms</span>
+        <div class="section-title">
+            FIND ME ON SOCIAL MEDIA
         </div>
 
-        <div class="social-list">
+        <div class="social-grid">
 
             <!-- TELEGRAM -->
-            <a class="social-card"
-               href="https://t.me/tdrforx"
+            <a href="https://t.me/tdrforx"
                target="_blank"
-               rel="noopener noreferrer">
+               rel="noopener noreferrer"
+               class="social-card telegram">
 
-                <div class="social-icon">
+                <div class="icon-box">
                     <svg viewBox="0 0 24 24">
                         <path d="M21.9 4.2 18.6 20c-.25 1.12-.9 1.4-1.83.87l-5.07-3.74-2.45 2.36c-.27.27-.5.5-1.03.5l.36-5.17 9.42-8.51c.41-.36-.09-.56-.64-.2L5.72 13.4.7 11.83c-1.1-.34-1.12-1.1.23-1.63L20.6 2.6c.9-.33 1.69.22 1.3 1.6z"/>
                     </svg>
                 </div>
 
-                <div class="social-info">
-                    <h3>Telegram</h3>
-                    <p>@tdrforx</p>
-                </div>
-
-                <span class="arrow">↗</span>
+                <h2>Telegram</h2>
+                <span class="visit">VISIT CHANNEL ↗</span>
             </a>
 
             <!-- TIKTOK -->
-            <a class="social-card"
-               href="https://www.tiktok.com/@tdr4x"
+            <a href="https://www.tiktok.com/@tdr4x"
                target="_blank"
-               rel="noopener noreferrer">
+               rel="noopener noreferrer"
+               class="social-card tiktok">
 
-                <div class="social-icon">
+                <div class="icon-box">
                     <svg viewBox="0 0 24 24">
                         <path d="M19.6 7.3a6.4 6.4 0 0 1-4.1-4.9V2h-3.7v13.7a2.8 2.8 0 1 1-2.8-2.8c.3 0 .7 0 1 .1V9.2a6.4 6.4 0 1 0 5.5 6.3V8.4a10 10 0 0 0 5.7 1.8V6.5a6.5 6.5 0 0 1-1.6-.2z"/>
                     </svg>
                 </div>
 
-                <div class="social-info">
-                    <h3>TikTok</h3>
-                    <p>@tdr4x</p>
-                </div>
-
-                <span class="arrow">↗</span>
+                <h2>TikTok</h2>
+                <span class="visit">WATCH VIDEOS ↗</span>
             </a>
 
             <!-- INSTAGRAM -->
-            <a class="social-card"
-               href="https://www.instagram.com/tdr_t16/"
+            <a href="https://www.instagram.com/tdr_t16/"
                target="_blank"
-               rel="noopener noreferrer">
+               rel="noopener noreferrer"
+               class="social-card instagram">
 
-                <div class="social-icon">
+                <div class="icon-box">
                     <svg viewBox="0 0 24 24">
                         <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.5-3.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/>
                     </svg>
                 </div>
 
-                <div class="social-info">
-                    <h3>Instagram</h3>
-                    <p>@tdr_t16</p>
-                </div>
-
-                <span class="arrow">↗</span>
+                <h2>Instagram</h2>
+                <span class="visit">FOLLOW ME ↗</span>
             </a>
 
             <!-- YOUTUBE -->
-            <a class="social-card"
-               href="https://www.youtube.com/@tdr4x"
+            <a href="https://www.youtube.com/@tdr4x"
                target="_blank"
-               rel="noopener noreferrer">
+               rel="noopener noreferrer"
+               class="social-card youtube">
 
-                <div class="social-icon">
+                <div class="icon-box">
                     <svg viewBox="0 0 24 24">
                         <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
                     </svg>
                 </div>
 
-                <div class="social-info">
-                    <h3>YouTube</h3>
-                    <p>@tdr4x</p>
-                </div>
-
-                <span class="arrow">↗</span>
+                <h2>YouTube</h2>
+                <span class="visit">WATCH VIDEOS ↗</span>
             </a>
 
         </div>
     </section>
 
-    <!-- FOOTER -->
     <footer class="footer">
-        <div class="footer-brand">T D R</div>
-        <p>© 2026 TDR. All rights reserved.</p>
-        <p>Designed with <span>purpose.</span></p>
+        <strong>T D R</strong>
+        <p>© 2026 TDR. ALL RIGHTS RESERVED.</p>
     </footer>
 
 </div>
